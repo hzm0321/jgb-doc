@@ -221,6 +221,21 @@ body::before {
   border-radius: 2px;
 }
 
+/* ==================== 文档全尺寸界面截图样式 ==================== */
+.markdown img[src*='/img/docs/'] {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto 24px;
+  border-radius: 12px;
+  border: 1px solid var(--jgb-border);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+
+[data-theme='light'] .markdown img[src*='/img/docs/'] {
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+
 /* ==================== FAQ 常见问题手风琴组件样式 (Docusaurus) ==================== */
 details.faq-accordion {
   background: var(--jgb-card);
