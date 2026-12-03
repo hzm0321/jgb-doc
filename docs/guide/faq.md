@@ -38,10 +38,10 @@ sidebar_label: 7. 常见问题 (FAQ)
 <details className="faq-accordion">
   <summary>3. 是否有 iOS / Android 客户端？如何在手机上安装？</summary>
   <div className="faq-content">
-    <p>目前已正式推出 <b>Android 客户端</b> 与 <b>iOS 客户端（TestFlight 公测中）</b>，同时完美兼容浏览器 PWA 轻应用：</p>
+    <p>目前已正式推出 <b>Android 客户端</b> 与 <b>iOS 客户端</b>，同时完美兼容浏览器 PWA 轻应用：</p>
     <ul>
       <li><b>Android 客户端</b>：访问官网下载区（<code>https://jigubao.app/home/#mobile-download</code>）通过官方直链或百度网盘下载 APK 安装包（支持 Android 8.0+）。</li>
-      <li><b>iOS 客户端</b>：通过官网下载区的 Apple TestFlight 链接加入公测即可安装。</li>
+      <li><b>iOS 客户端</b>：支持通过<a href="https://apps.apple.com/us/app/%E5%9F%BA%E4%BC%B0%E5%AE%9D/id6838238109?l=zh-Hans-CN" target="_blank" rel="noopener noreferrer">美区 App Store</a> 下载（或直接在美区 App Store 搜索「基估宝」）；中国大陆地区用户可通过官网下载区的 Apple TestFlight 链接下载安装。</li>
       <li><b>PWA 添加到桌面</b>：iOS Safari 点击分享按钮 →「添加到主屏幕」；Android Chrome/Edge 点击右上角菜单 →「添加到主屏幕 / 安装应用」。</li>
     </ul>
   </div>

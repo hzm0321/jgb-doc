@@ -1018,47 +1018,22 @@
   border: 1px solid rgba(52, 211, 153, 0.28);
 }
 
-.platformBadgeBeta {
-  background: rgba(96, 165, 250, 0.12);
-  color: #60a5fa;
-  border: 1px solid rgba(96, 165, 250, 0.28);
-}
-
 [data-theme='light'] .platformBadgeReady {
   background: rgba(5, 150, 105, 0.1);
   color: #059669;
   border-color: rgba(5, 150, 105, 0.25);
 }
 
-[data-theme='light'] .platformBadgeBeta {
-  background: rgba(37, 99, 235, 0.1);
-  color: #2563eb;
-  border-color: rgba(37, 99, 235, 0.25);
-}
-
-.statusDotReady,
-.statusDotBeta {
+.statusDotReady {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-}
-
-.statusDotReady {
   background: #34d399;
   box-shadow: 0 0 8px rgba(52, 211, 153, 0.8);
 }
 
-.statusDotBeta {
-  background: #60a5fa;
-  box-shadow: 0 0 8px rgba(96, 165, 250, 0.8);
-}
-
 [data-theme='light'] .statusDotReady {
   background: #059669;
-}
-
-[data-theme='light'] .statusDotBeta {
-  background: #2563eb;
 }
 
 .mobileCardTitle {

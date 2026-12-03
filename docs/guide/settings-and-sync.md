@@ -82,7 +82,7 @@ sidebar_label: 6. 设置、云同步与账号
 ### 客户端与 PWA 安装
 
 - **Android 客户端**：在官网 [移动端下载页](https://jigubao.app/home/#mobile-download) 提供官方直链 APK 安装包与百度网盘备用通道（支持 Android 8.0+）。
-- **iOS 客户端**：通过 Apple TestFlight 开启公测，点击官网 iOS 下载入口即可加入体验。
+- **iOS 客户端**：已上架 [美区 App Store](https://apps.apple.com/us/app/%E5%9F%BA%E4%BC%B0%E5%AE%9D/id6838238109?l=zh-Hans-CN)（或直接在美区 App Store 搜索「基估宝」）；中国大陆地区用户可通过官网 [移动端下载页](https://jigubao.app/home/#mobile-download) 的 Apple TestFlight 通道下载安装。
 - **浏览器 PWA**：在手机浏览器中也可直接添加到桌面作为轻应用使用：
   - **iOS (Safari)**：点击底部分享按钮 → 选择「添加到主屏幕」；
   - **Android (Chrome / Edge)**：在右上角菜单中选择「添加到主屏幕」或「安装应用」。

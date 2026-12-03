@@ -10,7 +10,7 @@ sidebar_label: 1. 快速上手与概览
 
 - **在线 Web 版**：[https://jigubao.app](https://jigubao.app)
 - **官方网站与文档**：[https://jigubao.app/home/](https://jigubao.app/home/)
-- **移动端下载（Android APK / iOS TestFlight）**：[https://jigubao.app/home/#mobile-download](https://jigubao.app/home/#mobile-download)
+- **移动端下载（Android APK / iOS 美区 App Store & TestFlight）**：[https://jigubao.app/home/#mobile-download](https://jigubao.app/home/#mobile-download)
 - **CLI 命令行文档**：[CLI 快速上手与概览](/docs/cli/intro)
 - **基础版开源仓库**：[https://github.com/hzm0321/real-time-fund](https://github.com/hzm0321/real-time-fund)
 
